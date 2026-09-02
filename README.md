@@ -59,7 +59,7 @@ Low-noise by design: only unambiguous, author-only breakers are **error** (fail 
 
 `unverified-write` は「その手順が実際は何もしなかった」を見つけるルールではない。静的解析にそれは
 見えない（実行しないと分からない）。見えるのは **読み直す場所がどこにも無い** という形だけで、
-そこから先＝実行時に実結果を取り直させるのは [genchi](https://github.com/hyuga611/genchi) の担当。
+そこから先＝実行時に実結果を取り直させるのは [groundtruth](https://github.com/hyuga611/airframe/tree/main/packages/groundtruth) の担当。
 
 > 誤検知＝狼少年化が唯一の死因。実データ230リポの監査で ERROR の誤検知をゼロに追い込みました（v0.1.1）。
 
@@ -150,7 +150,7 @@ Zero-dependency CI linters for repos where AI agents do the work. Each one fails
 | [reflint](https://github.com/hyuga611/reflint) | `AGENTS.md` / `llms.txt` / `CLAUDE.md` pointing at commands, scripts, or paths that no longer exist |
 | [skills-lint](https://github.com/hyuga611/skills-lint) | `SKILL.md` broken references + `name`/trigger collisions between skills |
 | **carrylint** ← you are here | Skills with the author's machine or model baked in — absolute paths, undeclared CLIs, unresolved placeholders |
-| [genchi](https://github.com/hyuga611/genchi) | Agents reporting "done" without re-fetching real-world state |
+| [groundtruth](https://github.com/hyuga611/airframe/tree/main/packages/groundtruth) | Agents reporting "done" without re-fetching real-world state |
 | [tracklint](https://github.com/hyuga611/tracklint) | Forms and CTAs that quietly stopped being wired for conversion tracking |
 | [tokenlint](https://github.com/hyuga611/tokenlint) | Hardcoded colors that bypass your design tokens |
 | [reflint for VS Code](https://github.com/hyuga611/reflint-vscode) | The same reflint checks, inline in the editor as you save |
